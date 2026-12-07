@@ -4,3 +4,4 @@
 2. Start Visual Studio.
 3. Continue without code.
 4. Go to View menu and select AWS Explorer.
+5. There are various services available. Go to desired service, here Amazon EC2 select/click to expand to view the actions available for service. 
