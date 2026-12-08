@@ -5,4 +5,6 @@
 3. Continue without code.
 4. Go to View menu and select AWS Explorer.
 5. There are various services available. Go to desired service, here Amazon EC2 select/click to expand to view the actions available for service.
-6. Select Key pairs under Amazon EC2 service and select view
+6. Select Key pairs under Amazon EC2 service and select view.
+7. On EC2 key pair tab view, select Create Key pair to create key pair and type the name for key pair.
+8. The key pair is ready to create, now click OK
