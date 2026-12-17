@@ -10,3 +10,5 @@
 8. The key pair is ready to create, now click OK.
 9. Right click on Instance under EC2 Instance, select Launch Instance.
 10. Here we're going to launch Window EC2 Instance. Window Instance are available in Advanced button on the Quick Launch window. Leave the default settings and click on Advanced button.
+11. In the Image Selection window, on the Viewing dropdown section, select Amazon Image, and then filter by using AMI_name prefix of Window_Server-2025-English-Full-Base, Select the latest image include date YYYY.MM.DD.
+12. 
