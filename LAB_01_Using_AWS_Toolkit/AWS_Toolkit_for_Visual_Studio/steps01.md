@@ -4,8 +4,8 @@
 2. Start Visual Studio.
 3. Continue without code.
 4. Go to __View__ menu and select __AWS Explorer__.
-5. There are various services available. Go to desired service, here Amazon EC2 select/click to expand to view the actions available for service.
-6. Select Key pairs under Amazon EC2 service and select view.
+5. There are various services available. Go to desired service, here __Amazon EC2__ select/click to expand to view the actions available for service.
+6. Select __Key pairs__ under __Amazon EC2__ service and select __view__.
 7. On EC2 key pair tab view, select Create Key pair to create key pair and type the name for key pair.
 8. The key pair is ready to create, now click OK.
 9. Right click on Instance under EC2 Instance, select Launch Instance.
