@@ -7,7 +7,7 @@
 5. There are various services available. Go to desired service, here __Amazon EC2__ select/click to expand to view the actions available for service.
 6. Select __Key pairs__ under __Amazon EC2__ service and select __view__.
 7. On __EC2 key pair__ tab view, select __Create Key pair__ to create key pair and type the name for key pair.
-8. The key pair is ready to create, now click OK.
+8. The key pair is ready to create, now click __OK__.
 9. Right click on Instance under EC2 Instance, select Launch Instance.
 10. Here we're going to launch Window EC2 Instance. Window Instance are available in __Advanced__ button on the __Quick Launch__ window. Leave the default settings and click on __Advanced__ button.
 11. In the __Image Selection window__, on the __Viewing__ dropdown section, select __Amazon Image__, and then filter by using AMI_name prefix of __Window_Server-2025-English-Full-Base__, Select the latest image include date YYYY.MM.DD.
