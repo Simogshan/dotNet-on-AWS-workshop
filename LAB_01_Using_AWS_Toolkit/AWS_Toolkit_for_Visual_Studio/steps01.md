@@ -11,4 +11,5 @@
 9. Right click on __Instance__ under __EC2 Instance__, select __Launch Instance__.
 10. Here we're going to launch Window EC2 Instance. Window Instance are available in __Advanced__ button on the __Quick Launch__ window. Leave the default settings and click on __Advanced__ button.
 11. In the __Image Selection window__, on the __Viewing__ dropdown section, select __Amazon Image__, and then filter by using AMI_name prefix of __Window_Server-2025-English-Full-Base__, Select the latest image include date YYYY.MM.DD.
-12. In __AMI Options__ change Instance type t3.small, leave the others default and press next to continue. 
+12. In __AMI Options__ change Instance type t3.small, leave the others default and press next to continue.
+13. In Storage Option, choose Default and press next to continue.
