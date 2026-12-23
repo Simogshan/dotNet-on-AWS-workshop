@@ -13,3 +13,5 @@
 11. In the __Image Selection window__, on the __Viewing__ dropdown section, select __Amazon Image__, and then filter by using AMI_name prefix of __Window_Server-2025-English-Full-Base__, Select the latest image include date YYYY.MM.DD.
 12. In __AMI Options__ change Instance type t3.small, leave the others default and press next to continue.
 13. In __Storage Option__, choose Default and press __Next__ to continue.
+14. In next screen is Tags, you can optionally add tags but for now no needed, So click Next.
+15. 
