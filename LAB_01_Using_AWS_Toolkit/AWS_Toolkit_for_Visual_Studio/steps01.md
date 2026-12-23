@@ -14,4 +14,5 @@
 12. In __AMI Options__ change Instance type t3.small, leave the others default and press next to continue.
 13. In __Storage Option__, choose Default and press __Next__ to continue.
 14. In next screen is Tags, you can optionally add tags but for now no needed, So click Next.
-15. 
+15. Now in Security Window, select the key pairs earlier you created and select your default security group. Click Next to continue.
+16. 
