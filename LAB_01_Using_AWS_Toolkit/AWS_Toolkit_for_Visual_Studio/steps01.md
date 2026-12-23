@@ -15,4 +15,4 @@
 13. In __Storage Option__, choose Default and press __Next__ to continue.
 14. In next screen is Tags, you can optionally add tags but for now no needed, So click Next.
 15. Now in Security Window, select the key pairs earlier you created and select your default security group. Click Next to continue.
-16. 
+16. In Review window, you can review your settings and click Launch to create Instance.
