@@ -17,4 +17,5 @@
 15. Now in __Security__ Window, select the key pairs earlier you created and select your default security group. Click __Next__ to continue.
 16. In __Review__ window, you can review your settings and click __Launch__ to create Instance.
 17. You should now able to view running EC2 Instance from within Visual Studio.
-18. Now log into EC2 Instance using Remote Desktop. Right click on the running instance and then click on Get Windows Passwords. 
+18. Now log into EC2 Instance using Remote Desktop. Right click on the running instance and then click on Get Windows Passwords.
+19. The Windows Administrator Password shows the decrypted Administrator password.
