@@ -19,3 +19,4 @@
 17. You should now able to view running EC2 Instance from within Visual Studio.
 18. Now log into EC2 Instance using Remote Desktop. Right click on the running instance and then click on __Get Windows Passwords__.
 19. The __Windows Administrator Password__ shows the decrypted Administrator password.
+20. Right click on the running instance and select Open Remote Desktop.
