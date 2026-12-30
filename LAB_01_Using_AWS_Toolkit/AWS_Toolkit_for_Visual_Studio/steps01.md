@@ -20,4 +20,4 @@
 18. Now log into EC2 Instance using Remote Desktop. Right click on the running instance and then click on __Get Windows Passwords__.
 19. The __Windows Administrator Password__ shows the decrypted Administrator password.
 20. Right click on the running instance and select __Open Remote Desktop__.
-21. Enter the login credentials which we retrieved from the Windows Administrator Password and click OK.
+21. Enter the login credentials which we retrieved from the __Windows Administrator Password__ and click __OK__.
