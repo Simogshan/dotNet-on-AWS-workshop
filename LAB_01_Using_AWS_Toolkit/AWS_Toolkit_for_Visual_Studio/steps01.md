@@ -21,4 +21,5 @@
 19. The __Windows Administrator Password__ shows the decrypted Administrator password.
 20. Right click on the running instance and select __Open Remote Desktop__.
 21. Enter the login credentials which we retrieved from the __Windows Administrator Password__ and click __OK__.
-22. Now you will see a prompt that lets you allow your IP address in the security group where the instance was launched. Click __OK__ button to continue. 
+22. Now you will see a prompt that lets you allow your IP address in the security group where the instance was launched. Click __OK__ button to continue.
+23. On the Remote Desktop Connection Screen, select Connect and click to continue.
